@@ -5,7 +5,7 @@
 [data-mode=light]{color-scheme:light;--panel:#F4F1EA;--raised:#FFFFFF;--ink:#131724;--dim:#44506B;--line:#CFC9BA;--left:#3F5BD6;--right:#B85A06;--on-signal:#FFFFFF;--ok:#1f7a45;--off:#C4271F}
 *{transition:background-color .25s,border-color .25s,color .25s,box-shadow .25s,transform .12s}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;overflow:hidden}
+html,body,#root{height:100%;overflow:hidden}
 body{color:var(--ink);font:14px/1.45 var(--ui);font-variant-numeric:tabular-nums;background:var(--panel)}
 #app{position:relative;z-index:1;height:100%;display:flex;flex-direction:column}
 :focus-visible{outline:2px solid var(--left);outline-offset:2px}
