@@ -307,7 +307,7 @@ html[data-screen=landing] #landing,html[data-screen=menu] #menu,html[data-screen
 .primary-btn:active{transform:translateY(1px);box-shadow:0 2px 0 color-mix(in srgb,var(--left) 55%,#000)}
 .primary-btn.active{box-shadow:0 3px 0 color-mix(in srgb,var(--right) 55%,#000)}
 @media (max-width:860px){.l-nav{display:flex;justify-content:space-between}.l-links{display:none}.tut-steps{grid-template-columns:1fr}.tut-formula-row{grid-template-columns:1fr}.tut-op{font-size:1.1rem;line-height:1}.tut{grid-template-columns:1fr}}
-@media (max-width:800px){.landing{height:auto;min-height:100dvh}.l-hero{grid-template-columns:1fr;text-align:center;padding-block:1rem}.l-copy{margin-inline:auto}.l-copy p{margin-inline:auto}.l-cta{justify-content:center}.l-art{justify-items:center;padding:1rem 0}.l-art::before{right:auto}.l-art .mascot{--m:clamp(13rem,52vw,18rem)}.l-features,.tut{grid-template-columns:1fr}}
+@media (max-width:800px){.landing{height:auto;min-height:100dvh}.l-hero{grid-template-columns:minmax(0,1fr);text-align:center;padding-block:1rem}.l-copy{margin-inline:auto}.l-copy p{margin-inline:auto}.l-cta{justify-content:center}.l-art{justify-items:center;padding:1rem 0}.l-art::before{right:auto}.l-art .mascot{--m:clamp(13rem,52vw,18rem)}.l-features,.tut{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.l-try-btn{display:none}}
 /* ---- keycap buttons (tactile: 3px bevel, drops on press) ---- */
 .key,.tool-btn,.outline-btn,.menu-btn,.primary-btn,.start-btn{display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;font:700 14px var(--ui);color:var(--ink);background:var(--raised);border:1.5px solid var(--line);border-radius:12px;padding:9px 16px;cursor:pointer;box-shadow:0 3px 0 var(--line);transition:transform .08s,box-shadow .08s,border-color .15s}
@@ -630,11 +630,12 @@ html[data-reduced] *,html[data-reduced] .fluid-bg i{animation:none!important;tra
 .hci-row.is-mute.highlighted{background:color-mix(in srgb,var(--off) 16%,var(--raised));border-color:color-mix(in srgb,var(--off) 55%,var(--line))}
 
 @media (max-width:1040px){
-  .about-grid,.guide-cols,.eval-vis-grid{grid-template-columns:1fr}
+  .about-grid,.guide-cols,.eval-vis-grid{grid-template-columns:minmax(0,1fr)}
+  .about-copy-card,.about-visual-card,.guide-shell,.g-col,.acc-panel,.step-card,.sim-box,.eval-cm-scroll{min-width:0;max-width:100%}
   .eval-kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .steps-flow{grid-template-columns:1fr;gap:0.75rem;margin-bottom:44px}
+  .steps-flow{grid-template-columns:minmax(0,1fr);gap:0.75rem;margin-bottom:44px}
   .flow-arrow svg{transform:rotate(90deg)}
-  .sim-bar{grid-template-columns:1fr;gap:0.5rem}
+  .sim-bar{grid-template-columns:minmax(0,1fr);gap:0.5rem}
   .sim-op{font-size:1rem;line-height:1}
 }
 
@@ -670,7 +671,8 @@ html[data-reduced] *,html[data-reduced] .fluid-bg i{animation:none!important;tra
   .eval-kpi-card{padding:0.85rem 0.9rem;border-radius:13px}
   .eval-kpi-card.is-loss{grid-column:span 2}
   .eval-kpi-val{font-size:1.42rem}
-  .eval-cm-scroll{-webkit-overflow-scrolling:touch}
+  .eval-cm-scroll{max-width:100%;-webkit-overflow-scrolling:touch}
+  .eval-cm-grid{min-width:290px}
   .lp-footer{padding:1.1rem 1rem calc(1.1rem + env(safe-area-inset-bottom))}
   .tut-wrap{padding:1.25rem 1rem 2.25rem;gap:1.15rem}
   .menu-card{padding:1.5rem 1.25rem}
@@ -679,13 +681,13 @@ html[data-reduced] *,html[data-reduced] .fluid-bg i{animation:none!important;tra
   .field input,.cloud-input{font-size:16px}
 
   /* Play Stage (#app) Mobile Layout */
-  .app-header{padding:6px 10px;gap:6px;flex-wrap:nowrap}
+  .app-header{padding:6px 10px;gap:6px;flex-wrap:wrap}
   .brand{gap:6px;min-width:0}
-  .menu-btn{width:38px;height:38px;border-radius:10px;flex:none}
+  .menu-btn{width:36px;height:36px;border-radius:10px;flex:none}
   .brand-link{gap:6px;padding:2px 4px}
-  .brand-link .mascot{--m:28px!important}
-  .brand-link h1{font-size:17px}
-  .header-controls{gap:5px;flex-wrap:nowrap}
+  .brand-link .mascot{--m:26px!important}
+  .brand-link h1{font-size:16px}
+  .header-controls{gap:5px;flex-wrap:wrap;justify-content:flex-end}
   .header-controls .tool-btn{padding:6px 9px;font-size:11.5px;border-radius:9px}
   .header-controls .primary-btn{padding:7px 12px;font-size:12.5px;border-radius:10px;gap:5px}
   #camera-status,#audio-status{padding:6px;gap:0}
