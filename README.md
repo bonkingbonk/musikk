@@ -1,4 +1,4 @@
-﻿# Aether Gesture Synth (Musikkk)
+﻿# Aether Gesture Synth (Musikkkk)
 
 An AI-driven Computer Vision Hand Gesture Synthesizer that transforms real-time hand poses into lush, gapless musical chords using MediaPipe Hands 3D landmark tracking and Tone.js sound synthesis.
 
